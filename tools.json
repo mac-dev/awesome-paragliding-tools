@@ -1,0 +1,317 @@
+{
+  "categories": {
+    "weather": {
+      "en": "Flying weather",
+      "de": "Flugwetter"
+    },
+    "planning": {
+      "en": "Route planning",
+      "de": "Flugplanung"
+    },
+    "thermals": {
+      "en": "Thermal maps",
+      "de": "Thermikkarten"
+    },
+    "live": {
+      "en": "Live tracking",
+      "de": "Livetracking"
+    },
+    "analysis": {
+      "en": "Flight analysis",
+      "de": "Fluganalyse"
+    },
+    "navigation": {
+      "en": "Navigation",
+      "de": "Navigation"
+    }
+  },
+  "pricing": {
+    "free": {
+      "en": "Free",
+      "de": "Kostenlos"
+    },
+    "sub": {
+      "en": "Subscription available",
+      "de": "Abo verfügbar"
+    },
+    "plus": {
+      "en": "Free + paid options",
+      "de": "Gratis + Extras"
+    },
+    "trial": {
+      "en": "Trial, then paid",
+      "de": "Testphase, dann kostenpflichtig"
+    },
+    "web": {
+      "en": "Free web access",
+      "de": "Webzugang gratis"
+    },
+    "unknown": {
+      "en": "Unconfirmed",
+      "de": "Ungeklärt"
+    }
+  },
+  "coverage": {
+    "eu": {
+      "en": "Europe focus",
+      "de": "Fokus Europa"
+    },
+    "world": {
+      "en": "Global",
+      "de": "Weltweit"
+    },
+    "tracks": {
+      "en": "Depends on tracks",
+      "de": "Je nach Tracks"
+    },
+    "alps": {
+      "en": "Alpine focus",
+      "de": "Fokus Alpen"
+    },
+    "ogn": {
+      "en": "OGN coverage",
+      "de": "OGN-Abdeckung"
+    },
+    "land": {
+      "en": "Most land areas",
+      "de": "Großteil der Landflächen"
+    },
+    "unknown": {
+      "en": "Unconfirmed",
+      "de": "Ungeklärt"
+    },
+    "maps": {
+      "en": "By map region",
+      "de": "Je nach Kartenregion"
+    }
+  },
+  "tools": [
+    {
+      "name": "Glidingpal · Paraplaner",
+      "url": "https://glidingpal.com/",
+      "category": "weather",
+      "pricing": "free",
+      "coverage": "eu",
+      "description": {
+        "en": "Compare launch windows with station readings. Sign in for wind and takeoff alerts.",
+        "de": "Flugfenster mit Stationswerten vergleichen. Für Wind- und Startmeldungen anmelden."
+      },
+      "reviewed": "2026-12-26",
+      "maintainerProject": true
+    },
+    {
+      "name": "Meteo-Parapente",
+      "url": "https://meteo-parapente.com/",
+      "category": "weather",
+      "pricing": "sub",
+      "coverage": "eu",
+      "description": {
+        "en": "Explore how the wind and thermal forecast change with height during the day.",
+        "de": "Wind und Thermik im Tagesverlauf auf verschiedenen Höhen prüfen."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "SundayPilots",
+      "url": "https://sundaypilots.com/",
+      "category": "weather",
+      "pricing": "free",
+      "coverage": "eu",
+      "description": {
+        "en": "Compare five days across several sites. The map estimates ridge lift and sink.",
+        "de": "Mehrere Fluggebiete über fünf Tage vergleichen. Die Karte schätzt Hangaufwind und Abwind."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "Windy.com",
+      "url": "https://www.windy.com/",
+      "category": "weather",
+      "pricing": "plus",
+      "coverage": "world",
+      "description": {
+        "en": "Compare weather models and check how wind changes with altitude.",
+        "de": "Wettermodelle vergleichen und den Wind in verschiedenen Höhen prüfen."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "XC Skies",
+      "url": "https://www.xcskies.com/",
+      "category": "weather",
+      "pricing": "trial",
+      "coverage": "world",
+      "description": {
+        "en": "Compare soaring forecasts along a route, including thermal strength and cloud base.",
+        "de": "Thermikstärke und Wolkenbasis entlang einer geplanten Strecke vergleichen."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "burnair Map",
+      "url": "https://www.burnair.cloud/",
+      "category": "planning",
+      "pricing": "plus",
+      "coverage": "alps",
+      "description": {
+        "en": "Explore takeoffs, valley winds and XC routes. Available layers depend on the plan.",
+        "de": "Startplätze, Talwind und XC-Routen erkunden. Die verfügbaren Ebenen hängen vom Abo ab."
+      },
+      "reviewed": "2026-12-26",
+      "source": "https://www.burnair.ch/abouebersicht/"
+    },
+    {
+      "name": "flyXC",
+      "url": "https://flyxc.app/",
+      "category": "planning",
+      "pricing": "unknown",
+      "coverage": "tracks",
+      "description": {
+        "en": "Plan a route, open a flight file or follow pilots carrying different trackers.",
+        "de": "Route planen, einen Flug öffnen oder Piloten mit unterschiedlichen Trackern verfolgen."
+      },
+      "reviewed": "2026-12-26",
+      "repository": "https://github.com/vicb/flyXC",
+      "license": "MIT"
+    },
+    {
+      "name": "Hike & Fly",
+      "url": "https://www.hikeandfly.org/",
+      "category": "planning",
+      "pricing": "web",
+      "coverage": "land",
+      "description": {
+        "en": "Estimate glide range from a summit in still air. The terrain grid is coarse.",
+        "de": "Gleitbereich ab einem Gipfel bei ruhender Luft abschätzen. Das Geländeraster ist grob."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "KK7 Thermal Map",
+      "url": "https://thermal.kk7.ch/",
+      "category": "thermals",
+      "pricing": "unknown",
+      "coverage": "tracks",
+      "description": {
+        "en": "Explore frequently flown lines and climb areas from past flights. This is historical data.",
+        "de": "Häufig geflogene Linien und Steiggebiete aus vergangenen Flügen erkunden. Die Daten sind historisch."
+      },
+      "reviewed": "2026-12-26",
+      "source": "https://kb.naviter.com/en/kb/kk7-map-layers-skyways-and-thermals/"
+    },
+    {
+      "name": "Thermal Information Map",
+      "url": "https://www.thermalmap.info/",
+      "category": "thermals",
+      "pricing": "unknown",
+      "coverage": "unknown",
+      "description": {
+        "en": "Explore hotspots, open IGC files and view regional RASP forecasts.",
+        "de": "Hotspots erkunden, IGC-Dateien öffnen und regionale RASP-Prognosen ansehen."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "Open Glider Network",
+      "url": "https://www.glidernet.org/",
+      "category": "live",
+      "pricing": "free",
+      "coverage": "ogn",
+      "description": {
+        "en": "Check receiver coverage and find live maps built on the OGN network.",
+        "de": "Empfängerabdeckung prüfen und Livekarten auf Basis des OGN-Netzes finden."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "Paratracker",
+      "url": "https://live.paratracker.in/",
+      "category": "live",
+      "pricing": "web",
+      "coverage": "ogn",
+      "description": {
+        "en": "Replay tracks and inspect winds aloft estimated from circling aircraft.",
+        "de": "Flugspuren abspielen und aus Kreisflügen geschätzten Höhenwind ansehen."
+      },
+      "reviewed": "2026-12-26",
+      "repository": "https://github.com/cyberorg/ogn-tracker-web",
+      "license": "MIT"
+    },
+    {
+      "name": "PureTrack",
+      "url": "https://puretrack.io/",
+      "category": "live",
+      "pricing": "plus",
+      "coverage": "tracks",
+      "description": {
+        "en": "Follow aircraft and personal trackers from multiple networks on one map.",
+        "de": "Fluggeräte und persönliche Tracker aus mehreren Netzen auf einer Karte verfolgen."
+      },
+      "reviewed": "2026-12-26",
+      "source": "https://puretrack.io/terms"
+    },
+    {
+      "name": "WeGlide",
+      "url": "https://www.weglide.org/",
+      "category": "analysis",
+      "pricing": "plus",
+      "coverage": "tracks",
+      "description": {
+        "en": "Analyse glider flights and compare routes and climbs with other pilots.",
+        "de": "Segelflüge auswerten und Strecken sowie Steigphasen mit anderen Piloten vergleichen."
+      },
+      "reviewed": "2026-12-26",
+      "source": "https://docs.weglide.org/legal/user_agreement.html"
+    },
+    {
+      "name": "XContest",
+      "url": "https://www.xcontest.org/",
+      "category": "analysis",
+      "pricing": "web",
+      "coverage": "world",
+      "description": {
+        "en": "Browse XC flights by date and launch area, then inspect individual tracks.",
+        "de": "XC-Flüge nach Datum und Startgebiet suchen und einzelne Flugspuren ansehen."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "SeeYou Navigator",
+      "url": "https://naviter.com/seeyou-navigator/",
+      "category": "navigation",
+      "pricing": "sub",
+      "coverage": "maps",
+      "description": {
+        "en": "Use a phone as a moving map and navigate a planned task.",
+        "de": "Das Smartphone als Flugkarte nutzen und eine geplante Aufgabe abfliegen."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "XCSoar",
+      "url": "https://www.xcsoar.org/",
+      "category": "navigation",
+      "pricing": "free",
+      "coverage": "maps",
+      "description": {
+        "en": "Load regional maps and plan tasks with a glide computer for gliders and paragliders.",
+        "de": "Regionale Karten laden und Aufgaben für Segelflug und Gleitschirm planen."
+      },
+      "reviewed": "2026-12-26",
+      "repository": "https://github.com/XCSoar/XCSoar",
+      "license": "GPL v2 (COPYING)"
+    },
+    {
+      "name": "XCTrack",
+      "url": "https://xctrack.org/",
+      "category": "navigation",
+      "pricing": "unknown",
+      "coverage": "maps",
+      "description": {
+        "en": "Configure an Android flight computer for XC flights and competitions.",
+        "de": "Android-Flugcomputer für Streckenflüge und Wettbewerbe konfigurieren."
+      },
+      "reviewed": "2026-12-26"
+    }
+  ]
+}
