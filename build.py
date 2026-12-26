@@ -14,7 +14,7 @@ for tool in tools:
     if name.casefold() in seen or tool["url"] in seen:
         raise ValueError(f"Duplicate: {name}")
     seen.update([name.casefold(), tool["url"]])
-    for key in ("url", "source", "repository"):
+    for key in ("url", "source", "repository", "video_url"):
         if key in tool:
             link = urlparse(tool[key])
             if link.scheme != "https" or not link.hostname:
@@ -53,6 +53,8 @@ def build(lang):
             link = f'[{t["name"]}]({t["url"]})'
             if t.get("maintainerProject"):
                 link += tr(" (our project)", " (eigenes Projekt)")
+            if t.get("video_url"):
+                desc += " [" + tr("Watch on YouTube", "Video auf YouTube") + "](" + t["video_url"] + ")"
             if t.get("source"):
                 desc += " [" + tr("Source", "Quelle") + "](" + t["source"] + ")"
             area = data["coverage"][t["coverage"]][lang]
