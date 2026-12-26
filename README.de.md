@@ -14,7 +14,7 @@
 
 | Tool | Einsatzzweck | Abdeckung | Kosten |
 |---|---|---|---|
-| [Glidingpal · Paraplaner](https://glidingpal.com/) (eigenes Projekt) | Flugfenster mit Stationswerten vergleichen. Für Wind- und Startmeldungen anmelden. | Fokus Europa | Kostenlos |
+| [Glidingpal · Paraplaner](https://glidingpal.com/) (eigenes Projekt) | Flugfenster mit Stationswerten vergleichen. Für Wind- und Startmeldungen anmelden. [Video auf YouTube](https://www.youtube.com/shorts/Ki818Ag4NIY) | Fokus Europa | Kostenlos |
 | [Meteo-Parapente](https://meteo-parapente.com/) | Wind und Thermik im Tagesverlauf auf verschiedenen Höhen prüfen. | Fokus Europa | Abo verfügbar |
 | [SundayPilots](https://sundaypilots.com/) | Mehrere Fluggebiete über fünf Tage vergleichen. Die Karte schätzt Hangaufwind und Abwind. | Fokus Europa | Kostenlos |
 | [Windy.com](https://www.windy.com/) | Wettermodelle vergleichen und den Wind in verschiedenen Höhen prüfen. | Weltweit | Gratis + Extras |
