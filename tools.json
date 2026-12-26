@@ -49,6 +49,10 @@
     "unknown": {
       "en": "Unconfirmed",
       "de": "Ungeklärt"
+    },
+    "extras": {
+      "en": "In-app purchases",
+      "de": "In-App-Käufe"
     }
   },
   "coverage": {
@@ -83,6 +87,14 @@
     "maps": {
       "en": "By map region",
       "de": "Je nach Kartenregion"
+    },
+    "au": {
+      "en": "Australia",
+      "de": "Australien"
+    },
+    "us": {
+      "en": "US focus",
+      "de": "Fokus USA"
     }
   },
   "tools": [
@@ -311,6 +323,78 @@
       "description": {
         "en": "Configure an Android flight computer for XC flights and competitions.",
         "de": "Android-Flugcomputer für Streckenflüge und Wettbewerbe konfigurieren."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "Australian National Site Guide",
+      "url": "https://siteguide.org.au/",
+      "category": "planning",
+      "pricing": "web",
+      "coverage": "au",
+      "description": {
+        "en": "Look up local site rules and club contacts before a trip to Australia.",
+        "de": "Vor einer Australienreise lokale Geländeregeln und zuständige Vereine nachschlagen."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "Paragliding Map",
+      "url": "https://www.paraglidingmap.com/",
+      "category": "planning",
+      "pricing": "trial",
+      "coverage": "world",
+      "description": {
+        "en": "Find launch and landing sites and check nearby weather stations.",
+        "de": "Start- und Landeplätze suchen und Wetterstationen in der Nähe prüfen."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "Aviation Weather Center",
+      "url": "https://www.aviationweather.gov/",
+      "category": "weather",
+      "pricing": "web",
+      "coverage": "us",
+      "description": {
+        "en": "Compare airport observations (METAR) with forecasts (TAF) for regional context.",
+        "de": "Flugplatzmeldungen (METAR) und Prognosen (TAF) für einen regionalen Überblick vergleichen."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "Windy.app",
+      "url": "https://windy.app/",
+      "category": "weather",
+      "pricing": "unknown",
+      "coverage": "world",
+      "description": {
+        "en": "Browse the wind map and forecasts for individual spots. Separate service from Windy.com.",
+        "de": "Windkarte und Prognosen für einzelne Spots ansehen. Eigenständiger Dienst neben Windy.com."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "Flyskyhy",
+      "url": "https://www.flyskyhy.com/",
+      "category": "navigation",
+      "pricing": "extras",
+      "coverage": "maps",
+      "description": {
+        "en": "Use an iPhone as a flight instrument. Airspace and waypoint features are optional purchases.",
+        "de": "Das iPhone als Fluginstrument verwenden. Lufträume und Wegpunkte sind optional zukaufbar."
+      },
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "Gaggle",
+      "url": "https://www.flygaggle.com/",
+      "category": "analysis",
+      "pricing": "unknown",
+      "coverage": "tracks",
+      "description": {
+        "en": "Record flights and replay the track in 3D. Live tracking is also available.",
+        "de": "Flüge aufzeichnen und den Track in 3D abspielen. Auch Livetracking ist verfügbar."
       },
       "reviewed": "2026-12-26"
     }
