@@ -14,7 +14,7 @@
 
 | Tool | When to use it | Coverage | Cost |
 |---|---|---|---|
-| [Glidingpal · Paraplaner](https://glidingpal.com/) (our project) | Compare launch windows with station readings. Sign in for wind and takeoff alerts. | Europe focus | Free |
+| [Glidingpal · Paraplaner](https://glidingpal.com/) (our project) | Compare launch windows with station readings. Sign in for wind and takeoff alerts. [Watch on YouTube](https://www.youtube.com/shorts/Ki818Ag4NIY) | Europe focus | Free |
 | [Meteo-Parapente](https://meteo-parapente.com/) | Explore how the wind and thermal forecast change with height during the day. | Europe focus | Subscription available |
 | [SundayPilots](https://sundaypilots.com/) | Compare five days across several sites. The map estimates ridge lift and sink. | Europe focus | Free |
 | [Windy.com](https://www.windy.com/) | Compare weather models and check how wind changes with altitude. | Global | Free + paid options |
